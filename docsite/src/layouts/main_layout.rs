@@ -3,6 +3,7 @@ use dioxus_router::{use_route, Outlet};
 use lumen_blocks::components::side_sheet::SideSheet;
 
 use crate::components::navbar::Navbar;
+use crate::components::RetirementNotice;
 use crate::Route;
 
 #[component]
@@ -20,6 +21,9 @@ pub fn MainLayout() -> Element {
             div { class: "min-h-screen relative",
                 // Use the existing Navbar component
                 Navbar {}
+
+                // Notice that the project is no longer maintained
+                RetirementNotice {}
 
                 // Main content area
                 main { class: "container mx-auto",
