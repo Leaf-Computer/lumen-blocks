@@ -7,6 +7,9 @@
 -----
 <br/>
 
+> [!WARNING]
+> Thank you for considering Lumen Blocks. **Unfortunately, this project is no longer actively maintained,** so it is not recommended for use in new projects. If you need UI components for Dioxus, please consider using the official [Dioxus Components](https://dioxuslabs.com/components) instead.
+
 Lumen is an ARIA-accessible, styled, opinionated component library for Dioxus inspired by the [shadcn UI](https://ui.shadcn.com) project, and built on top of the [Dioxus Primitives](https://github.com/DioxusLabs/components) unstyled components library.
 
 > [!IMPORTANT]
